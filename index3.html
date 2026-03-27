@@ -1,0 +1,91 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="zh-Hant"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;問卷載入中&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="robots" content="noindex,nofollow" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>place-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #f7f8fb;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: min(92vw, 520px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 24px rgba(0,0,0,.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.spinner {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 4px solid #dbe3f1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top-color: #4f6ea9;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: spin 1s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes spin { to { transform: rotate(360deg); } }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p { margin: 8px 0 0; line-height: 1.6; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a { color: #4f6ea9; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="spinner"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;問卷載入中，請稍候…&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="fallback" style="display:none;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>若未自動跳轉，請點擊</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a id="manualLink" href="#"&gt;這裡&lt;/a&gt;。</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const URL_A = "https://www.surveycake.com/s/7qvp3"; // A：高LTS × 高LQS</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const URL_B = "https://www.surveycake.com/s/YVndz"; // B：高LTS × 低LQS</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const URL_C = "https://www.surveycake.com/s/42vYB"; // C：低LTS × 高LQS</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const URL_D = "https://www.surveycake.com/s/XmnLM"; // D：低LTS × 低LQS</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const targets = [</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ url: URL_A, group: "A" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ url: URL_B, group: "B" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ url: URL_C, group: "C" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>{ url: URL_D, group: "D" }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const pick = targets[Math.floor(Math.random() * targets.length)];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const finalUrl = pick.url + (pick.url.includes("?") ? "&amp;" : "?") + "group=" + encodeURIComponent(pick.group);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const manualLink = document.getElementById("manualLink");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>manualLink.href = finalUrl;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("fallback").style.display = "block";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>window.location.replace(finalUrl);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, 500);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
